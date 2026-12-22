@@ -31,19 +31,19 @@ Attributes and Methods
 
 - Sample
 - name, parent_ratio, isotope
-- __init__ (), get_name(), get_parent_ratio(), get_isotope(), set_parent_ratio(ratio), get_info()
+- `__init__` (), get_name(), get_parent_ratio(), get_isotope(), set_parent_ratio(ratio), get_info()
 
 MeteoriteSample
 - meteorite_type, discovery_location, classification
-- __init__ (...), get_info()
+- `__init__` (...), get_info()
 
 RockSample
 - rock_type, origin
-- __init__ (...), get_info()
+- `__init__` (...), get_info()
 
 StellarData
 - name, stellar_mass, luminosity, temperature
-- __init__ (...), validate_positive(value, label), get_name(), get_stellar_mass(), get_luminosity(), get_temperature(), get_info()
+- `__init__` (...), validate_positive(value, label), get_name(), get_stellar_mass(), get_luminosity(), get_temperature(), get_info()
 
 <<abstract>> DatingMethod
 - No attributes
@@ -51,19 +51,19 @@ StellarData
 
 RadiometricDating
 - half_life
-- __init__(half_life), calculate_age(subject), get_method_info()
+- `__init__`(half_life), calculate_age(subject), get_method_info()
 
 StellarDating
 - No attributes
-- __init__ (), calculate_age(subject), get_method_info()
+- `__init__` (), calculate_age(subject), get_method_info()
 
 DatingResult
 - subject: Sample / StellarData, method: DatingMethod, estimated_age
-- __init__(...), display_result()
+- `__init__`(...), display_result()
 
 DatingManager
 - results: list[DatingResult]
-- __init__(), process_subject(...), display_all_results()
+- `__init__`(), process_subject(...), display_all_results()
 
 Interaction Between Classes
 
