@@ -49,7 +49,8 @@ Scientists determining absolute ages for different meteor samples, as well as hi
 
 Class Diagram
 
-<img width="211" height="318" alt="image" src="https://github.com/user-attachments/assets/1e882c14-5e1a-4d3c-b8ba-62b0a30a4ba9" />
+<img width="1280" height="900" alt="image" src="https://github.com/user-attachments/assets/b2018daf-aad9-4ecf-aa08-c60b731f1c2b" />
+
 
 ### Goals:
 
