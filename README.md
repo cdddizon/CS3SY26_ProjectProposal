@@ -17,7 +17,7 @@ The application quickly computes dozens of rock samples' ages using a consistent
 
 Classes
 
-- Sample: This stores the information of the sample the student inputs, or the info of any sample they choose from the archive.
+- Sample: Stores the information of the sample the student inputs, or the info of any sample they choose from the archive.
 - MeteoriteSample: Inherits from Sample and adds extraterrestrial characteristics.
 - RockSample: Inherits from Sample and adds geological characteristics.
 - StellarData: Stores physical parameters of stars for non-radiometric age/lifetime estimation.
@@ -41,7 +41,11 @@ Attributes and Methods
 
 Interaction Between Classes
 
-MeteoritesSample is the data storage and handles the initialization of attributes, while DatingCalc handles all the methods such as computational logic and the formulas needed. The latter accepts the former as input. Separating them makes the program simpler.
+- RockSample and MeteoriteSample inherit from Sample to reuse core isotope data while adding geological/astronomical characteristics.
+- RadiometricDating and StellarDating extend DatingMethod to provide specific calculation rules.
+- RadiometricDating depends on Sample (and its subclasses) to read parent_ratio via get_parent_ratio().
+- StellarDating depends on StellarData to read stellar parameters via its getters.
+- DatingManager accepts any subject paired with any DatingMethod inside process_subject(), calls calculate_age(), constructs a DatingResult, and stores it inside results.
 
 Target users
 
