@@ -8,7 +8,7 @@
 1. Dizon, Catrice Daniele D.
 2. Bautista, Aubrey Rexie Angel D.
 3. Chu, Diorella Ingrid L.
-### Date (Proposal Date)  : Nov 19, 2026
+### Date (Proposal Date)  : Dec 22, 2026
 ### Project Description:
 
 The application quickly computes dozens of rock samples' ages using a consistent, structured system. It addresses the problem of the likelihood of errors and tedious process from manually calculating entire datasets of measurements.
