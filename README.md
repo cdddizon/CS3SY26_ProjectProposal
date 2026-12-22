@@ -17,15 +17,15 @@ The application quickly computes dozens of rock samples' ages using a consistent
 
 Classes
 
-- MeteoriteSample - This is to store the information of the meteorite sample the student inputs, or the info of any sample they choose from the archive
-
-- DatingCalc - This is to contain all the formulas and commands regarding the meteorite sample (basically all or most of the methods needed)
-
-Main Features
-
-- Contains name of the meteorite sample, stores amount of parent isotope, and saves half-life of said isotope
- 
-- Calculates the estimated age, and gets the decay curve
+- Sample: This stores the information of the sample the student inputs, or the info of any sample they choose from the archive.
+- MeteoriteSample: Inherits from Sample and adds extraterrestrial characteristics.
+- RockSample: Inherits from Sample and adds geological characteristics.
+- StellarData: Stores physical parameters of stars for non-radiometric age/lifetime estimation.
+- DatingMethod: Contains all the formulas and commands regarding the sample.
+- RadiometricDating: Computes estimated ages for Sample objects (RockSample, MeteoriteSample).
+- StellarDating: Estimates stellar main-sequence lifespan/age from StellarData attributes.
+- DatingResult: Coordinates calculations across multiple subjects and maintains an organized list of computed results.
+- DatingManager: Turns each calculation outcome into a self-contained record for clean display, comparison, and future file export.
 
 Attributes and Methods
 
